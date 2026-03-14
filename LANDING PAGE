@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Landing Page</title>
+
+<style>
+
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navigation Bar */
+nav{
+    background:#333;
+    color:white;
+    display:flex;
+    justify-content:space-between;
+    padding:15px 40px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:20px;
+}
+
+/* Hero Section */
+.hero{
+    height:90vh;
+    background:linear-gradient(to right,#4facfe,#00f2fe);
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:50px;
+}
+
+.hero p{
+    font-size:20px;
+    margin:15px 0;
+}
+
+.btn{
+    background:white;
+    color:#333;
+    padding:12px 20px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+/* Features */
+.features{
+    display:flex;
+    justify-content:space-around;
+    padding:40px;
+    background:#f4f4f4;
+}
+
+.feature-box{
+    width:30%;
+    text-align:center;
+    background:white;
+    padding:20px;
+    border-radius:8px;
+}
+
+/* Footer */
+footer{
+    background:#333;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- Navigation -->
+<nav>
+    <h2>MyBrand</h2>
+    <div>
+        <a href="#">Home</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+    </div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <h1>Welcome to Our Website</h1>
+    <p>Create amazing websites easily with HTML and CSS.</p>
+    <a href="#" class="btn">Get Started</a>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+
+<div class="feature-box">
+<h3>Fast</h3>
+<p>Our website loads quickly and performs smoothly.</p>
+</div>
+
+<div class="feature-box">
+<h3>Responsive</h3>
+<p>Works perfectly on mobile, tablet, and desktop devices.</p>
+</div>
+
+<div class="feature-box">
+<h3>Easy to Use</h3>
+<p>Simple design that anyone can understand easily.</p>
+</div>
+
+</section>
+
+<!-- Footer -->
+<footer>
+<p>© 2026 Landing Page | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
